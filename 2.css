@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #d3d3d3;
+}
+.registration-form {
+    background-color: rgb(255, 255, 255);
+    padding: 30px;
+    border-radius: 0px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+.form-group {
+    margin-bottom: 15px;
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 0px;
+    box-sizing: border-box;
+}
+.two-columns {
+    display: flex;
+    gap: 15px;
+}
+.two-columns input {
+    flex: 1;
+}
+.gender {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+.gender label {
+    display: inline-block;
+}
+.checkbox-group {
+    margin-bottom: 15px;
+}
+.checkbox-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #ffbb00;
+    border: none;
+    border-radius: 0px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #ffa900;
+}

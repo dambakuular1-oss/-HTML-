@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="2.css">
+</head>
+<body>
+    <form class="registration-form">
+        <h1>Responsive Registration Form</h1>
+        
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+
+        <div class="form-group">
+            <label for="repassword">Re-type Password</label>
+            <input type="password" id="repassword" name="repassword" required>
+        </div>
+
+        <div class="form-group two-columns">
+            <div>
+                <label for="firstname">First Name</label>
+                <input type="text" id="firstname" name="firstname" required>
+            </div>
+            <div>
+                <label for="lastname">Last Name</label>
+                <input type="text" id="lastname" name="lastname" required>
+            </div>
+        </div>
+
+        <div class="form-group gender">
+            <label1><input type="radio" name="gender" value="male" required> Male</label1>
+            <label1><input type="radio" name="gender" value="female" required> Female</label1>
+        </div>
+
+        <div class="form-group">
+            <labela for="country">Select a country</labela>
+            <select id="country" name="country" required>
+                <option value="">-- Select a country --</option>
+                <option value="usa">USA</option>
+                <option value="canada">Canada</option>
+                <option value="uk">UK</option>
+                <!-- Добавьте другие страны по необходимости -->
+            </select>
+        </div>
+
+        <div class="form-group checkbox-group">
+            <input type="checkbox" id="terms" name="terms" required>
+            <label1 for="terms">I agree with terms and conditions</label1>
+        </div>
+
+        <div class="form-group checkbox-group">
+            <input type="checkbox" id="newsletter" name="newsletter">
+            <label1 for="newsletter">I want to receive the newsletter</label1>
+        </div>
+
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>
